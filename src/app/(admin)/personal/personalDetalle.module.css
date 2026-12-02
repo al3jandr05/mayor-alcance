@@ -1,0 +1,449 @@
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.backButton {
+  align-self: flex-start;
+  min-height: 30px;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.pageTitle {
+  margin: 0;
+  color: var(--color-text-strong);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-xl);
+  background: var(--color-card);
+}
+
+.avatar {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-text-strong);
+  color: var(--color-primary-contrast);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.profileInfo {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.nameAndRole {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-strong);
+  font-size: 13px;
+}
+
+.profileInfo p {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.salarySummary {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.salaryBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  min-width: 112px;
+  padding: 7px 10px;
+  border-radius: var(--radius-lg);
+  background: var(--color-field);
+}
+
+.salaryBox span {
+  color: var(--color-text-muted);
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.salaryBox strong {
+  color: var(--color-text-strong);
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+.netSalary {
+  background: var(--color-success-bg);
+}
+
+.netSalary strong {
+  color: var(--color-success);
+}
+
+.scheduleCard,
+.recordCard {
+  min-width: 0;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-xl);
+  background: var(--color-card);
+}
+
+.scheduleCard {
+  padding: 10px 12px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.sectionTitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--color-primary);
+}
+
+.sectionTitle h2 {
+  margin: 0;
+  color: var(--color-text-strong);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sectionTitle > span {
+  color: var(--color-text-muted);
+  font-size: 10px;
+}
+
+.scheduleActions {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.scheduleActions button {
+  min-height: 30px;
+  padding: 6px 10px;
+  font-size: 11px;
+}
+
+.scheduleGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.dayCard {
+  min-width: 0;
+  padding: 7px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-field);
+}
+
+.dayOff {
+  background: var(--color-neutral-bg);
+}
+
+.dayHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  min-height: 15px;
+  margin-bottom: 4px;
+  color: var(--color-text-strong);
+  font-size: 9px;
+}
+
+.workingToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--color-text-muted);
+  font-size: 9px;
+}
+
+.workingToggle input {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+  accent-color: var(--color-primary);
+}
+
+.restDescription {
+  color: var(--color-text-muted);
+  font-size: 9px;
+}
+
+.restDescription {
+  margin: 7px 0 3px;
+}
+
+.timeFields {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.timeRow {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  align-items: center;
+  gap: 3px;
+  color: var(--color-text-muted);
+  font-size: 9px;
+}
+
+.timeRow input {
+  width: 100%;
+  min-width: 0;
+  height: 24px;
+  padding: 2px 4px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-card);
+  color: var(--color-text-strong);
+  font: inherit;
+  font-size: 10px;
+}
+
+.timeRow input:disabled {
+  opacity: 1;
+}
+
+.scheduleError {
+  margin: 7px 0 0;
+  color: var(--color-danger);
+  font-size: 11px;
+}
+
+.recordsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 10px;
+}
+
+.recordCard {
+  display: flex;
+  flex-direction: column;
+  min-height: 300px;
+  padding: 12px;
+}
+
+.recordHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.recordHeader h2 {
+  margin: 0 0 2px;
+  color: var(--color-text-strong);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.recordHeader > div > strong {
+  display: block;
+  font-size: 15px;
+  line-height: 1.15;
+}
+
+.recordHeader button {
+  min-height: 30px;
+  padding: 6px 9px;
+  font-size: 10px;
+}
+
+.total-warning {
+  color: var(--color-warning);
+}
+
+.total-danger {
+  color: var(--color-danger-strong);
+}
+
+.total-success {
+  color: var(--color-success);
+}
+
+.recordList {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.recordItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 8px 9px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-lg);
+  background: var(--color-field);
+}
+
+.recordCopy,
+.recordValue {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.recordCopy strong {
+  overflow-wrap: anywhere;
+  color: var(--color-text-strong);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.recordCopy span {
+  color: var(--color-text-muted);
+  font-size: 9px;
+}
+
+.recordValue {
+  flex: 0 0 auto;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.recordValue > strong {
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.recordValue .extraHours {
+  color: var(--color-info);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.emptyRecords {
+  margin: 0;
+  padding: 12px 0;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.modalFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.extraFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fullRow {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 1000px) {
+  .scheduleGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .recordsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .profile {
+    flex-wrap: wrap;
+  }
+
+  .salarySummary {
+    width: 100%;
+    margin-left: 52px;
+  }
+
+  .salaryBox {
+    flex: 1 1 0;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .scheduleActions {
+    width: 100%;
+  }
+
+  .scheduleActions button {
+    flex: 1 1 auto;
+  }
+
+  .scheduleGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recordsGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .recordCard {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .pageTitle {
+    font-size: 21px;
+  }
+
+  .salarySummary {
+    margin-left: 0;
+  }
+
+  .extraFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

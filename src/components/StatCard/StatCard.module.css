@@ -1,0 +1,117 @@
+.card {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--color-divider);
+  border-radius: 9px;
+  background: var(--color-card);
+}
+
+.withAside {
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 23px;
+  height: 23px;
+  border-radius: var(--radius-sm);
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.value {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+  color: #000;
+}
+
+.valueLg {
+  font-size: 22px;
+}
+
+.footnote {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.chip {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 7px 9px;
+  border-radius: var(--radius-lg);
+  background: var(--color-field);
+  white-space: nowrap;
+}
+
+.chipLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.chipValue {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bg-success {
+  background: var(--color-success-bg);
+}
+.bg-danger {
+  background: var(--color-danger-bg);
+}
+.bg-warning {
+  background: var(--color-warning-bg);
+}
+.bg-info {
+  background: var(--color-info-bg);
+}
+.bg-neutral {
+  background: var(--color-neutral-bg);
+}
+
+.text-success {
+  color: var(--color-success);
+}
+.text-danger {
+  color: var(--color-danger-strong);
+}
+.title.text-danger {
+  color: var(--color-danger);
+}
+.text-warning {
+  color: var(--color-warning);
+}
+.text-info {
+  color: var(--color-info);
+}
+.text-neutral {
+  color: var(--color-neutral);
+}

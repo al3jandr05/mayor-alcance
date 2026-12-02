@@ -1,0 +1,24 @@
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .kpis {
+    grid-template-columns: 1fr;
+  }
+}
+
+.datesCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dateEnd {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+

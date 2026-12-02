@@ -1,0 +1,47 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.track {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.segment {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-nav);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.segment:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.active {
+  background: var(--color-primary);
+  color: var(--color-primary-contrast);
+}

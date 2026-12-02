@@ -1,0 +1,94 @@
+/* ==========================================================
+   Paleta y tokens globales — Mayor Alcance (según Figma)
+   ========================================================== */
+:root {
+  /* Superficies */
+  --color-app-bg: #f5f4f1;
+  --color-sidebar-bg: #ffffff;
+  --color-surface: #f3f7f6;
+  --color-card: #ffffff;
+  --color-field: #f6f9f8;
+  --color-close-bg: #f2f4f4;
+  --color-backdrop: rgba(30, 36, 36, 0.5);
+
+  /* Marca */
+  --color-primary: #287c79;
+  --color-primary-hover: #206a68;
+  --color-primary-contrast: #ffffff;
+  --color-secondary: #d7e8e3;
+  --color-secondary-hover: #c9ded8;
+
+  /* Texto */
+  --color-text: #3f4c51;
+  --color-text-strong: #33464b;
+  --color-text-table-head: #50686b;
+  --color-text-muted: #748589;
+  --color-text-placeholder: #849496;
+  --color-text-subtle: #829194;
+  --color-text-nav: #52686b;
+  --color-text-nav-active: #ffffff;
+  --color-text-pagination: #606060;
+
+  /* Bordes */
+  --color-border: #d5e2de;
+  --color-border-strong: #a9bfba;
+  --color-divider: #e4ece9;
+
+  /* Estados */
+  --color-success: #15803d;
+  --color-success-bg: #dcfce7;
+  --color-danger: #b91c1c;
+  --color-danger-strong: #dc2626;
+  --color-danger-bg: #fee2e2;
+  --color-warning: #b45309;
+  --color-warning-bg: #fef3c7;
+  --color-info: #0369a1;
+  --color-info-bg: #e0f2fe;
+  --color-neutral: #64748b;
+  --color-neutral-bg: #f1f5f9;
+
+  /* Radios */
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 15px;
+  --radius-2xl: 20px;
+
+  --shadow-modal: 0 16px 40px 0 rgba(0, 0, 0, 0.18);
+  --shadow-popover: 0 10px 24px rgba(30, 36, 36, 0.14);
+
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-app-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

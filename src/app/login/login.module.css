@@ -1,0 +1,138 @@
+.page {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: var(--color-card);
+}
+
+.imagePanel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52.78%;
+  max-width: 760px;
+  min-height: 100vh;
+  padding: 32px;
+  background: linear-gradient(180deg, #bec8c7 0%, #869695 52%, #3a4746 100%);
+}
+
+.placeholderCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px 32px;
+  border: 1.5px dashed rgba(69, 84, 83, 0.45);
+  border-radius: 16px;
+  background: rgba(231, 231, 231, 0.55);
+  text-align: center;
+}
+
+.placeholderTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.placeholderDesc {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+.formPanel {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 48px;
+  background: var(--color-card);
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 390px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  border: 1.5px solid var(--color-app-bg);
+  border-radius: 99px;
+  background: var(--color-surface);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.brandName {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.greeting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: normal;
+  color: var(--color-text);
+}
+
+.subtitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.submitBtn {
+  padding: 14px 20px;
+}
+
+.footer {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-placeholder);
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .imagePanel {
+    display: none;
+  }
+
+  .formPanel {
+    padding: 32px 24px;
+  }
+}
